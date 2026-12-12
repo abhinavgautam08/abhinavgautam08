@@ -64,9 +64,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 October 2026 - To: 31 October 2026
+From: 05 December 2026 - To: 12 December 2026
 
-No activity tracked
+JavaScript   4 hrs 20 mins         █████████████░░░░░░░░░░░░   51.69 %
+Other        1 hr 43 mins          █████░░░░░░░░░░░░░░░░░░░░   20.60 %
 ```
 
 <!--END_SECTION:waka-->
