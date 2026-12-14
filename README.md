@@ -64,10 +64,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 05 December 2026 - To: 12 December 2026
+From: 06 December 2026 - To: 13 December 2026
 
-JavaScript   4 hrs 20 mins         █████████████░░░░░░░░░░░░   51.69 %
-Other        1 hr 43 mins          █████░░░░░░░░░░░░░░░░░░░░   20.60 %
+JavaScript   2 hrs 59 mins         ████████████▒░░░░░░░░░░░░   49.44 %
+Other        1 hr 29 mins          ██████▒░░░░░░░░░░░░░░░░░░   24.67 %
 ```
 
 <!--END_SECTION:waka-->
