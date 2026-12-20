@@ -64,11 +64,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 11 December 2026 - To: 18 December 2026
+From: 12 December 2026 - To: 19 December 2026
 
-TypeScript   55 mins               ████████░░░░░░░░░░░░░░░░░   32.26 %
-Astro        34 mins               █████░░░░░░░░░░░░░░░░░░░░   20.08 %
-Other        30 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.90 %
+JavaScript   4 hrs 17 mins         ██████████▓░░░░░░░░░░░░░░   42.26 %
+Other        1 hr 43 mins          ████▒░░░░░░░░░░░░░░░░░░░░   16.89 %
 ```
 
 <!--END_SECTION:waka-->
