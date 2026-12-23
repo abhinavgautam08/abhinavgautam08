@@ -4,9 +4,10 @@
 </p>
 
 <!-- Modern Dark Header -->
-<p align="center">
-  <img src="./assets/hero.svg" alt="Abhinav Adarsh — clean code, real products." width="100%" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=abhinavgautam08&mode=light&v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=abhinavgautam08&mode=dark&v=2026-11-11" width="100%" alt="Abhinav Adarsh's repositories as a metro map, one line per language" />
+</picture>
 
 <!-- Sleek Social Link Cards -->
 <p align="center">
