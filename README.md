@@ -58,8 +58,13 @@
 
 <!-- Weekly Coding Activity -->
 ### Coding Activity 
-<!-- START_SECTION:waka -->
-<!-- END_SECTION:waka -->
+<!--START_SECTION:waka-->
+
+```txt
+
+```
+<!--END_SECTION:waka-->
+
 
 <p align="center"> <a href="https://leetcode.com/u/abhinavgautam08/" target="_blank"> <img src="https://leetcode-stats-fast.vercel.app/?username=abhinavgautam08&theme=dark&border_radius=10&ext=heatmap" alt="LeetCode Stats" width="100%" /> </a> </p><p align="center"> <img src="https://leetcode-badge-showcase.vercel.app/api?username=abhinavgautam08&theme=transparent&border=no-border&animated=true" alt="LeetCode Badges" /> </p>
 <!-- Working Set -->
