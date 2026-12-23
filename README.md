@@ -24,7 +24,6 @@
 <p align="center">
   <img src="./assets/now.svg" width="100%" alt="Now: building full stack projects, contributing to open source, profile views, and finishing my degree" />
 </p>
-
 <br/>
 
 <!-- Featured Projects -->
@@ -44,7 +43,6 @@
   <a href="https://abhinavgautam08-cryptofolio.streamlit.app/" target="_blank"><img src="./assets/project-5.svg" width="48.5%" alt="Cryptofolio" /></a>&nbsp;
   <a href="https://strlink.rf.gd/" target="_blank"><img src="./assets/project-6.svg" width="48.5%" alt="Strlink" /></a>
 </p>
-
 <br/>
 
 <!-- Contribution Activity Graph -->
@@ -55,79 +53,13 @@
     <img src="https://raw.githubusercontent.com/abhinavgautam08/abhinavgautam08/output/pacman-contribution-graph-dark.svg" alt="Pacman Contribution Activity" width="100%" />
   </picture>
 </p>
-
 <br/>
 
 <!-- Weekly Coding Activity -->
-### Weekly Coding Activity (WakaTime)
+### Coding Activity 
+<!-- START_SECTION:waka -->
+<!-- END_SECTION:waka -->
 
-<!--START_SECTION:waka-->
-
-```txt
-From: 15 December 2026 - To: 22 December 2026
-
-JavaScript   10 hrs 21 mins        ██████████▒░░░░░░░░░░░░░░   41.69 %
-Other        8 hrs 16 mins         ████████▒░░░░░░░░░░░░░░░░   33.29 %
-```
-
-<!--END_SECTION:waka-->
-
-**Fun fact:** "I love exploring new tech trends!"
-
-<br/>
-
+<p align="center"> <a href="https://leetcode.com/u/abhinavgautam08/" target="_blank"> <img src="https://leetcode-stats-fast.vercel.app/?username=abhinavgautam08&theme=dark&border_radius=10&ext=heatmap" alt="LeetCode Stats" width="100%" /> </a> </p><p align="center"> <img src="https://leetcode-badge-showcase.vercel.app/api?username=abhinavgautam08&theme=transparent&border=no-border&animated=true" alt="LeetCode Badges" /> </p>
 <!-- Working Set -->
-<h3 align="center">working set</h3>
-
-<p align="center">
-  <img src="./assets/typescript.svg" width="38" height="38" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/react.svg" width="38" height="38" alt="React" title="React" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/nodedotjs.svg" width="38" height="38" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/python.svg" width="38" height="38" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/postgresql.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/git.svg" width="38" height="38" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp;
-  <img src="./assets/github.svg" width="38" height="38" alt="GitHub" title="GitHub" />
-</p>
-
-<br/>
-
-<!-- Analytics & Activity Dashboard (Previous Version) -->
-## Analytics & Activity Dashboard
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abhinavgautam08&theme=chartreuse_dark&animation=sequence&duration=2&name=Abhinav+Adarsh&title_color=ffffff&bg_color=000000" alt="GitHub Profile Details" width="32%" />
-</p>
-
-<br/>
-
-<!-- LeetCode Stats -->
-## LeetCode Stats
-
-<p align="center">
-  <img src="https://leetcode-stats-fast.vercel.app/?username=abhinavgautam08&theme=dark&border_radius=10&ext=heatmap" alt="LeetCode Stats" width="100%" />
-</p>
-
-<br/>
-
-<!-- Achievements & Milestones -->
-## Achievements & Milestones
-
-<!-- LeetCode Badges -->
-<div align="center">
-  <img src="https://leetcode-badge-showcase.vercel.app/api?username=abhinavgautam08&theme=transparent&border=no-border&animated=true" alt="LeetCode Badges" />
-</div>
-
-<br/>
-
-<!-- Holopin Badges -->
-<div align="center">
-  <a href="https://holopin.io/@abhinavgautam08" target="_blank">
-    <img src="https://holopin.me/abhinavgautam08" alt="Holopin Badges" />
-  </a>
-</div>
-
-<br/>
-
-<div align="center">
-  <b>Coded with passion by <a href="https://github.com/abhinavgautam08" target="_blank" style="text-decoration: none; color: inherit;">Abhinav Adarsh</a></b><br/>
-</div>
+<h3 align="center">Working Set</h3><p align="center"> <img src="./assets/typescript.svg" width="38" height="38" alt="TypeScript" title="TypeScript" />&nbsp;&nbsp;&nbsp; <img src="./assets/react.svg" width="38" height="38" alt="React" title="React" />&nbsp;&nbsp;&nbsp; <img src="./assets/nodedotjs.svg" width="38" height="38" alt="Node.js" title="Node.js" />&nbsp;&nbsp;&nbsp; <img src="./assets/python.svg" width="38" height="38" alt="Python" title="Python" />&nbsp;&nbsp;&nbsp; <img src="./assets/postgresql.svg" width="38" height="38" alt="PostgreSQL" title="PostgreSQL" />&nbsp;&nbsp;&nbsp; <img src="./assets/git.svg" width="38" height="38" alt="Git" title="Git" />&nbsp;&nbsp;&nbsp; <img src="./assets/github.svg" width="38" height="38" alt="GitHub" title="GitHub" /> </p>
