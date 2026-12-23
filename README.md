@@ -6,7 +6,7 @@
 <!-- Modern Dark Header -->
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/metro-map?username=abhinavgautam08&mode=light&v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/metro-map?username=abhinavgautam08&mode=dark&v=2026-11-11" width="100%" alt="Abhinav Adarsh's repositories as a metro map, one line per language" />
+  <img src="https://www.gitskins.com/api/section/metro-map?username=abhinavgautam08&mode=dark&v=2026-11-11" width="100%" alt="Abhinav Adarsh's" />
 </picture>
 
 <!-- Sleek Social Link Cards -->
