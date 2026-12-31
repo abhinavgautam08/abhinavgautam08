@@ -61,9 +61,13 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 December 2026 - To: 29 December 2026
+From: 23 December 2026 - To: 30 December 2026
 
-Other         7 hrs 52 mins         ██████▒░░░░░░░░░░░░░░░░░░   24.95 %
+JSON          4 hrs 46 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.69 %
+Python        4 hrs 6 mins          ███▒░░░░░░░░░░░░░░░░░░░░░   13.51 %
+JavaScript    3 hrs 57 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   13.02 %
+Markdown      3 hrs 56 mins         ███▒░░░░░░░░░░░░░░░░░░░░░   12.93 %
+Other         3 hrs 30 mins         ███░░░░░░░░░░░░░░░░░░░░░░   11.49 %
 ```
 
 <!--END_SECTION:waka-->
