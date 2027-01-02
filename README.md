@@ -61,10 +61,10 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 24 December 2026 - To: 31 December 2026
+From: 25 December 2026 - To: 01 January 2027
 
-Markdown      5 hrs 43 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.67 %
-Other         4 hrs 55 mins         ████░░░░░░░░░░░░░░░░░░░░░   16.02 %
+Markdown      5 hrs 43 mins         ████▓░░░░░░░░░░░░░░░░░░░░   18.68 %
+Other         4 hrs 48 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.67 %
 ```
 
 <!--END_SECTION:waka-->
